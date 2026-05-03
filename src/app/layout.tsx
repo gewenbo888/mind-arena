@@ -50,6 +50,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Mind Arena · 思维竞技场" }],
     title: "Mind Arena — Human vs AI Thinking, Side by Side",
     description:
       "Expose reasoning as a process. Compare how humans and AI models break down assumptions, inferences, and mistakes across logic, strategy, ethics, and open-ended problems.",
@@ -60,6 +61,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Mind Arena — Human vs AI Thinking",
     description:
